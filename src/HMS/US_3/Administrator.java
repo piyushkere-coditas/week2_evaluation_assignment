@@ -16,20 +16,24 @@ public class Administrator {
         System.out.print("Enter your choice: ");
 
         int choice = sc.nextInt();
-
-        switch (choice) {
-            case 1:
-                selectedRoom = new StandardRoom();
-                break;
-            case 2:
-                selectedRoom = new DeluxeRoom();
-                break;
-            case 3:
-                selectedRoom = new SuiteRoom();
-                break;
-            default:
-                System.out.println("Invalid input");
-                return;
+        if (choice<1 || choice>3){
+            System.out.println("Invalid input");
+        }
+        else{
+            switch (choice) {
+                case 1:
+                    selectedRoom = new StandardRoom();
+                    break;
+                case 2:
+                    selectedRoom = new DeluxeRoom();
+                    break;
+                case 3:
+                    selectedRoom = new SuiteRoom();
+                    break;
+                default:
+                    System.out.println("Invalid input");
+                    return;
+            }
         }
 
         selectedRoom.setRoom();

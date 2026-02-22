@@ -9,6 +9,7 @@ class InvalidGuestException extends Exception{
     }
 }
 
+
 public class GuestData {
     Scanner sc = new Scanner(System.in);
     ArrayList<Guest> guestList = new ArrayList<>();

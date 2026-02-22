@@ -13,20 +13,25 @@ public class Main {
             System.out.println("3. Exit");
             System.out.print("Enter your choice: ");
             int choice = sc.nextInt();
-
-            switch (choice){
-                case 1:
-                    gd.addGuest();
-                    break;
-                case 2:
-                    gd.viewGuests();
-                    break;
-                case 3:
-                    System.out.println("Exiting...");
-                    return;
-                default:
-                    System.out.println("Invalid choice");
+            if(choice<1 || choice>3){
+                System.out.println("Invalid input");
+            }else {
+                switch (choice){
+                    case 1:
+                        gd.addGuest();
+                        break;
+                    case 2:
+                        gd.viewGuests();
+                        break;
+                    case 3:
+                        System.out.println("Exiting...");
+                        return;
+                    default:
+                        System.out.println("Invalid choice");
+                }
             }
+
+
         }
 
     }
